@@ -7,13 +7,6 @@ pipeline {
 
     stages {
 
-        stage('Checkout') {
-            steps {
-                git credentialsId: 'git_credentials',
-                    url: 'https://github.com/VOTRE_COMPTE/calculatrice.git'
-            }
-        }
-
         stage('Build') {
             steps {
                 sh 'mvn clean package'
